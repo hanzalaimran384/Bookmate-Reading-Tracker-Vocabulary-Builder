@@ -65,3 +65,31 @@ bool loadDictionary(Word dictionary[], int &wordCount)
 
     return true;
 }
+
+// =====================================
+// 2. SAVE DICTIONARY
+// =====================================
+
+bool saveDictionary(const Word dictionary[], int wordCount)
+{
+    ofstream file(DICTIONARY_FILE);
+
+    if (!file)
+    {
+        return false;
+    }
+
+    for (int i = 0; i < wordCount; i++)
+    {
+        file << dictionary[i].word << "|"
+             << dictionary[i].meaning << "|"
+             << dictionary[i].partOfSpeech << "|"
+             << dictionary[i].examples[0] << "|"
+             << dictionary[i].examples[1] << "|"
+             << dictionary[i].predefined << endl;
+    }
+
+    file.close();
+
+    return true;
+}

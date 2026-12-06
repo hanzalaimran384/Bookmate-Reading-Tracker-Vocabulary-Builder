@@ -78,7 +78,7 @@ bool saveDictionary(const Word dictionary[], int wordCount)
     {
         return false;
     }
-
+          // adding data from dictionary to files 
     for (int i = 0; i < wordCount; i++)
     {
         file << dictionary[i].word << "|"

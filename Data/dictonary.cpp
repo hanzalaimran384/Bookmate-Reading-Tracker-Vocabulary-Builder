@@ -5,6 +5,7 @@
 // 1. LOAD DICTIONARY
 // =====================================
 
+//loading the dictonary
 bool loadDictionary(Word dictionary[], int &wordCount)
 {
     ifstream file(DICTIONARY_FILE);
@@ -16,7 +17,7 @@ bool loadDictionary(Word dictionary[], int &wordCount)
 
     wordCount = 0;
     string line;
-
+//using getline to take data from dictonary
     while (getline(file, line) &&
            wordCount < MAX_DICTIONARY_WORDS)
     {
@@ -28,7 +29,7 @@ bool loadDictionary(Word dictionary[], int &wordCount)
         stringstream ss(line);
 
         Word w;
-
+//breaking the whole line and giving each word to status 
         getline(ss, w.word, '|');
         getline(ss, w.meaning, '|');
         getline(ss, w.partOfSpeech, '|');
@@ -59,7 +60,7 @@ bool loadDictionary(Word dictionary[], int &wordCount)
 
         wordCount++;
     }
-
+//closing our file 
     file.close();
 
     return true;

@@ -14,7 +14,7 @@ const int MAX_DICTIONARY_WORDS = 500;
 const int MAX_EXAMPLES = 2;
 
 const string DICTIONARY_FILE = "dictionary.txt";
-const string BOOKS_FILE = "data/books.txt";
+const string BOOKS_FILE = "books.txt";
 
 struct Word
 {

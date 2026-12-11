@@ -13,7 +13,7 @@ const int MAX_WORDS_PER_BOOK = 50;
 const int MAX_DICTIONARY_WORDS = 500;
 const int MAX_EXAMPLES = 2;
 
-const string DICTIONARY_FILE = "data/dictionary.txt";
+const string DICTIONARY_FILE = "dictionary.txt";
 const string BOOKS_FILE = "data/books.txt";
 
 struct Word

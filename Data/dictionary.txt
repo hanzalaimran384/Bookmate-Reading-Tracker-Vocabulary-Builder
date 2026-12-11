@@ -1,302 +1,303 @@
-# BookMate predefined dictionary: 300 entries
-# Format: word|meaning|part_of_speech|example_1|example_2
-ability|the power or skill to do something|noun|The ability was discussed during the class.|We learned an important lesson about ability.
-absence|the state of being away or missing|noun|The absence was discussed during the class.|We learned an important lesson about absence.
-access|the way to enter or use something|noun|The access was discussed during the class.|We learned an important lesson about access.
-achievement|something successfully completed|noun|The achievement was discussed during the class.|We learned an important lesson about achievement.
-advantage|something that helps you succeed|noun|The advantage was discussed during the class.|We learned an important lesson about advantage.
-advice|a suggestion about what to do|noun|The advice was discussed during the class.|We learned an important lesson about advice.
-aim|a goal or purpose|noun|The aim was discussed during the class.|We learned an important lesson about aim.
-analysis|careful study of something|noun|The analysis was discussed during the class.|We learned an important lesson about analysis.
-approach|a way of dealing with something|noun|The approach was discussed during the class.|We learned an important lesson about approach.
-argument|a reason or set of reasons supporting an idea|noun|The argument was discussed during the class.|We learned an important lesson about argument.
-attention|careful notice or thought|noun|The attention was discussed during the class.|We learned an important lesson about attention.
-attitude|the way someone thinks or feels|noun|The attitude was discussed during the class.|We learned an important lesson about attitude.
-authority|the power or right to make decisions|noun|The authority was discussed during the class.|We learned an important lesson about authority.
-benefit|a helpful or useful result|noun|The benefit was discussed during the class.|We learned an important lesson about benefit.
-challenge|a difficult task that tests ability|noun|The challenge was discussed during the class.|We learned an important lesson about challenge.
-choice|an act of selecting between options|noun|The choice was discussed during the class.|We learned an important lesson about choice.
-circumstance|a fact or condition affecting a situation|noun|The circumstance was discussed during the class.|We learned an important lesson about circumstance.
-community|a group of people living or working together|noun|The community was discussed during the class.|We learned an important lesson about community.
-comparison|the act of examining similarities and differences|noun|The comparison was discussed during the class.|We learned an important lesson about comparison.
-competition|a situation in which people try to do better than others|noun|The competition was discussed during the class.|We learned an important lesson about competition.
-concept|a general idea|noun|The concept was discussed during the class.|We learned an important lesson about concept.
-confidence|belief in yourself or something|noun|The confidence was discussed during the class.|We learned an important lesson about confidence.
-consequence|a result of an action|noun|The consequence was discussed during the class.|We learned an important lesson about consequence.
-consideration|careful thought about something|noun|The consideration was discussed during the class.|We learned an important lesson about consideration.
-context|the situation surrounding a word or event|noun|The context was discussed during the class.|We learned an important lesson about context.
-contribution|something given to help achieve a result|noun|The contribution was discussed during the class.|We learned an important lesson about contribution.
-conversation|an informal talk between people|noun|The conversation was discussed during the class.|We learned an important lesson about conversation.
-decision|a choice made after thinking|noun|The decision was discussed during the class.|We learned an important lesson about decision.
-definition|an explanation of what a word or idea means|noun|The definition was discussed during the class.|We learned an important lesson about definition.
-demand|a strong need or request|noun|The demand was discussed during the class.|We learned an important lesson about demand.
-development|the process of growing or improving|noun|The development was discussed during the class.|We learned an important lesson about development.
-difference|the way in which things are not the same|noun|The difference was discussed during the class.|We learned an important lesson about difference.
-difficulty|a problem that makes something hard|noun|The difficulty was discussed during the class.|We learned an important lesson about difficulty.
-discovery|something found or learned for the first time|noun|The discovery was discussed during the class.|We learned an important lesson about discovery.
-discussion|a conversation about a particular subject|noun|The discussion was discussed during the class.|We learned an important lesson about discussion.
-effect|a change caused by something|noun|The effect was discussed during the class.|We learned an important lesson about effect.
-effort|the energy used to do something|noun|The effort was discussed during the class.|We learned an important lesson about effort.
-environment|the surroundings in which people or things exist|noun|The environment was discussed during the class.|We learned an important lesson about environment.
-evidence|facts that help show something is true|noun|The evidence was discussed during the class.|We learned an important lesson about evidence.
-example|something that shows how a rule or idea works|noun|The example was discussed during the class.|We learned an important lesson about example.
-experience|knowledge gained by doing or seeing something|noun|The experience was discussed during the class.|We learned an important lesson about experience.
-failure|lack of success|noun|The failure was discussed during the class.|We learned an important lesson about failure.
-feature|an important part or quality of something|noun|The feature was discussed during the class.|We learned an important lesson about feature.
-focus|the main point of attention|noun|The focus was discussed during the class.|We learned an important lesson about focus.
-goal|something a person wants to achieve|noun|The goal was discussed during the class.|We learned an important lesson about goal.
-growth|the process of becoming larger or better|noun|The growth was discussed during the class.|We learned an important lesson about growth.
-habit|something a person does regularly|noun|The habit was discussed during the class.|We learned an important lesson about habit.
-impact|a strong effect or influence|noun|The impact was discussed during the class.|We learned an important lesson about impact.
-improvement|a change that makes something better|noun|The improvement was discussed during the class.|We learned an important lesson about improvement.
-individual|one person or thing|noun|The individual was discussed during the class.|We learned an important lesson about individual.
-influence|the power to affect someone or something|noun|The influence was discussed during the class.|We learned an important lesson about influence.
-information|facts or details about something|noun|The information was discussed during the class.|We learned an important lesson about information.
-intention|a plan or purpose to do something|noun|The intention was discussed during the class.|We learned an important lesson about intention.
-knowledge|information and understanding gained through learning|noun|The knowledge was discussed during the class.|We learned an important lesson about knowledge.
-method|a particular way of doing something|noun|The method was discussed during the class.|We learned an important lesson about method.
-mistake|an action or idea that is not correct|noun|The mistake was discussed during the class.|We learned an important lesson about mistake.
-motivation|the reason or desire to do something|noun|The motivation was discussed during the class.|We learned an important lesson about motivation.
-objective|a specific goal|noun|The objective was discussed during the class.|We learned an important lesson about objective.
-opinion|a belief or view about something|noun|The opinion was discussed during the class.|We learned an important lesson about opinion.
-opportunity|a suitable chance to do something|noun|The opportunity was discussed during the class.|We learned an important lesson about opportunity.
-option|one possible choice|noun|The option was discussed during the class.|We learned an important lesson about option.
-outcome|the final result of an action|noun|The outcome was discussed during the class.|We learned an important lesson about outcome.
-pattern|a repeated or regular way in which something happens|noun|The pattern was discussed during the class.|We learned an important lesson about pattern.
-performance|how well someone does a task|noun|The performance was discussed during the class.|We learned an important lesson about performance.
-permission|approval to do something|noun|The permission was discussed during the class.|We learned an important lesson about permission.
-perspective|a particular way of seeing something|noun|The perspective was discussed during the class.|We learned an important lesson about perspective.
-possibility|something that may happen or be true|noun|The possibility was discussed during the class.|We learned an important lesson about possibility.
-practice|repeated activity to improve a skill|noun|The practice was discussed during the class.|We learned an important lesson about practice.
-process|a series of steps to achieve something|noun|The process was discussed during the class.|We learned an important lesson about process.
-progress|movement toward a goal|noun|The progress was discussed during the class.|We learned an important lesson about progress.
-purpose|the reason something is done|noun|The purpose was discussed during the class.|We learned an important lesson about purpose.
-quality|how good or bad something is|noun|The quality was discussed during the class.|We learned an important lesson about quality.
-reason|a cause or explanation|noun|The reason was discussed during the class.|We learned an important lesson about reason.
-relationship|the way two or more people or things are connected|noun|The relationship was discussed during the class.|We learned an important lesson about relationship.
-research|careful study to discover information|noun|The research was discussed during the class.|We learned an important lesson about research.
-resource|something useful that can be used|noun|The resource was discussed during the class.|We learned an important lesson about resource.
-responsibility|a duty that someone is expected to handle|noun|The responsibility was discussed during the class.|We learned an important lesson about responsibility.
-result|something that happens because of an action|noun|The result was discussed during the class.|We learned an important lesson about result.
-routine|a regular way of doing things|noun|The routine was discussed during the class.|We learned an important lesson about routine.
-skill|the ability to do something well|noun|The skill was discussed during the class.|We learned an important lesson about skill.
-solution|an answer to a problem|noun|The solution was discussed during the class.|We learned an important lesson about solution.
-source|the place something comes from|noun|The source was discussed during the class.|We learned an important lesson about source.
-strategy|a plan for reaching a goal|noun|The strategy was discussed during the class.|We learned an important lesson about strategy.
-structure|the way parts are arranged|noun|The structure was discussed during the class.|We learned an important lesson about structure.
-success|the achievement of a desired goal|noun|The success was discussed during the class.|We learned an important lesson about success.
-suggestion|an idea offered for someone to consider|noun|The suggestion was discussed during the class.|We learned an important lesson about suggestion.
-support|help or encouragement|noun|The support was discussed during the class.|We learned an important lesson about support.
-task|a piece of work to complete|noun|The task was discussed during the class.|We learned an important lesson about task.
-technique|a particular way of doing something|noun|The technique was discussed during the class.|We learned an important lesson about technique.
-theory|an explanation based on ideas or evidence|noun|The theory was discussed during the class.|We learned an important lesson about theory.
-thought|an idea or opinion|noun|The thought was discussed during the class.|We learned an important lesson about thought.
-tradition|a custom passed through generations|noun|The tradition was discussed during the class.|We learned an important lesson about tradition.
-value|the importance or usefulness of something|noun|The value was discussed during the class.|We learned an important lesson about value.
-variety|a number of different types|noun|The variety was discussed during the class.|We learned an important lesson about variety.
-viewpoint|a person's way of thinking about something|noun|The viewpoint was discussed during the class.|We learned an important lesson about viewpoint.
-warning|information about possible danger or trouble|noun|The warning was discussed during the class.|We learned an important lesson about warning.
-welfare|health, happiness, and well-being|noun|The welfare was discussed during the class.|We learned an important lesson about welfare.
-wisdom|the ability to make good decisions using experience|noun|The wisdom was discussed during the class.|We learned an important lesson about wisdom.
-wonder|a feeling of surprise or admiration|noun|The wonder was discussed during the class.|We learned an important lesson about wonder.
-achieve|to succeed in doing or completing something|verb|Students achieve the task during the lesson.|We should achieve carefully before making a decision.
-adapt|to change to suit a new situation|verb|Students adapt the task during the lesson.|We should adapt carefully before making a decision.
-admit|to agree that something is true|verb|Students admit the task during the lesson.|We should admit carefully before making a decision.
-analyse|to study something carefully|verb|Students analyse the task during the lesson.|We should analyse carefully before making a decision.
-apply|to use something for a purpose|verb|Students apply the task during the lesson.|We should apply carefully before making a decision.
-argue|to give reasons for or against an idea|verb|Students argue the task during the lesson.|We should argue carefully before making a decision.
-arrange|to put things in a planned order|verb|Students arrange the task during the lesson.|We should arrange carefully before making a decision.
-assess|to judge the quality or importance of something|verb|Students assess the task during the lesson.|We should assess carefully before making a decision.
-assume|to accept something as true without proof|verb|Students assume the task during the lesson.|We should assume carefully before making a decision.
-avoid|to stay away from something|verb|Students avoid the task during the lesson.|We should avoid carefully before making a decision.
-behave|to act in a particular way|verb|Students behave the task during the lesson.|We should behave carefully before making a decision.
-belong|to be part of a group or place|verb|Students belong the task during the lesson.|We should belong carefully before making a decision.
-calculate|to find an answer using mathematics|verb|Students calculate the task during the lesson.|We should calculate carefully before making a decision.
-clarify|to make something easier to understand|verb|Students clarify the task during the lesson.|We should clarify carefully before making a decision.
-combine|to join things together|verb|Students combine the task during the lesson.|We should combine carefully before making a decision.
-communicate|to share information or ideas|verb|Students communicate the task during the lesson.|We should communicate carefully before making a decision.
-compare|to examine how things are similar or different|verb|Students compare the task during the lesson.|We should compare carefully before making a decision.
-compete|to try to do better than others|verb|Students compete the task during the lesson.|We should compete carefully before making a decision.
-complete|to finish something|verb|Students complete the task during the lesson.|We should complete carefully before making a decision.
-concentrate|to give all your attention to something|verb|Students concentrate the task during the lesson.|We should concentrate carefully before making a decision.
-confirm|to show that something is true|verb|Students confirm the task during the lesson.|We should confirm carefully before making a decision.
-consider|to think carefully about something|verb|Students consider the task during the lesson.|We should consider carefully before making a decision.
-construct|to build or make something|verb|Students construct the task during the lesson.|We should construct carefully before making a decision.
-contribute|to give something to help a group or cause|verb|Students contribute the task during the lesson.|We should contribute carefully before making a decision.
-convince|to make someone believe something|verb|Students convince the task during the lesson.|We should convince carefully before making a decision.
-create|to make something new|verb|Students create the task during the lesson.|We should create carefully before making a decision.
-decide|to make a choice|verb|Students decide the task during the lesson.|We should decide carefully before making a decision.
-define|to explain the meaning of something|verb|Students define the task during the lesson.|We should define carefully before making a decision.
-demonstrate|to show how something works|verb|Students demonstrate the task during the lesson.|We should demonstrate carefully before making a decision.
-depend|to need or rely on someone or something|verb|Students depend the task during the lesson.|We should depend carefully before making a decision.
-describe|to say what someone or something is like|verb|Students describe the task during the lesson.|We should describe carefully before making a decision.
-design|to plan how something will look or work|verb|Students design the task during the lesson.|We should design carefully before making a decision.
-develop|to grow or improve over time|verb|Students develop the task during the lesson.|We should develop carefully before making a decision.
-discover|to find something for the first time|verb|Students discover the task during the lesson.|We should discover carefully before making a decision.
-discuss|to talk about something in detail|verb|Students discuss the task during the lesson.|We should discuss carefully before making a decision.
-divide|to separate something into parts|verb|Students divide the task during the lesson.|We should divide carefully before making a decision.
-educate|to teach someone|verb|Students educate the task during the lesson.|We should educate carefully before making a decision.
-encourage|to give someone confidence or support|verb|Students encourage the task during the lesson.|We should encourage carefully before making a decision.
-establish|to create or set up something|verb|Students establish the task during the lesson.|We should establish carefully before making a decision.
-evaluate|to judge the value or quality of something|verb|Students evaluate the task during the lesson.|We should evaluate carefully before making a decision.
-examine|to look at something carefully|verb|Students examine the task during the lesson.|We should examine carefully before making a decision.
-exist|to be real or present|verb|Students exist the task during the lesson.|We should exist carefully before making a decision.
-expand|to become larger or make something larger|verb|Students expand the task during the lesson.|We should expand carefully before making a decision.
-explain|to make an idea clear|verb|Students explain the task during the lesson.|We should explain carefully before making a decision.
-explore|to learn about something by examining it|verb|Students explore the task during the lesson.|We should explore carefully before making a decision.
-express|to communicate a thought or feeling|verb|Students express the task during the lesson.|We should express carefully before making a decision.
-identify|to recognize or name someone or something|verb|Students identify the task during the lesson.|We should identify carefully before making a decision.
-illustrate|to explain with examples or pictures|verb|Students illustrate the task during the lesson.|We should illustrate carefully before making a decision.
-imagine|to form an idea or picture in your mind|verb|Students imagine the task during the lesson.|We should imagine carefully before making a decision.
-improve|to make or become better|verb|Students improve the task during the lesson.|We should improve carefully before making a decision.
-include|to have something as a part|verb|Students include the task during the lesson.|We should include carefully before making a decision.
-increase|to become or make greater in amount|verb|Students increase the task during the lesson.|We should increase carefully before making a decision.
-indicate|to show or point out something|verb|Students indicate the task during the lesson.|We should indicate carefully before making a decision.
-inform|to give someone facts or details|verb|Students inform the task during the lesson.|We should inform carefully before making a decision.
-inspire|to make someone want to do something|verb|Students inspire the task during the lesson.|We should inspire carefully before making a decision.
-interpret|to explain the meaning of something|verb|Students interpret the task during the lesson.|We should interpret carefully before making a decision.
-introduce|to present someone or something for the first time|verb|Students introduce the task during the lesson.|We should introduce carefully before making a decision.
-investigate|to try to discover facts about something|verb|Students investigate the task during the lesson.|We should investigate carefully before making a decision.
-maintain|to keep something in good condition|verb|Students maintain the task during the lesson.|We should maintain carefully before making a decision.
-manage|to control or organize something|verb|Students manage the task during the lesson.|We should manage carefully before making a decision.
-measure|to find the size, amount, or level of something|verb|Students measure the task during the lesson.|We should measure carefully before making a decision.
-mention|to speak or write about something briefly|verb|Students mention the task during the lesson.|We should mention carefully before making a decision.
-observe|to watch something carefully|verb|Students observe the task during the lesson.|We should observe carefully before making a decision.
-obtain|to get something|verb|Students obtain the task during the lesson.|We should obtain carefully before making a decision.
-organize|to arrange things in order|verb|Students organize the task during the lesson.|We should organize carefully before making a decision.
-participate|to take part in an activity|verb|Students participate the task during the lesson.|We should participate carefully before making a decision.
-perform|to carry out an action or task|verb|Students perform the task during the lesson.|We should perform carefully before making a decision.
-persuade|to encourage someone to agree or act|verb|Students persuade the task during the lesson.|We should persuade carefully before making a decision.
-predict|to say what may happen in the future|verb|Students predict the task during the lesson.|We should predict carefully before making a decision.
-prepare|to make something ready|verb|Students prepare the task during the lesson.|We should prepare carefully before making a decision.
-prevent|to stop something from happening|verb|Students prevent the task during the lesson.|We should prevent carefully before making a decision.
-produce|to make or create something|verb|Students produce the task during the lesson.|We should produce carefully before making a decision.
-promote|to support or encourage the growth of something|verb|Students promote the task during the lesson.|We should promote carefully before making a decision.
-protect|to keep someone or something safe|verb|Students protect the task during the lesson.|We should protect carefully before making a decision.
-prove|to show that something is true|verb|Students prove the task during the lesson.|We should prove carefully before making a decision.
-provide|to give something that is needed|verb|Students provide the task during the lesson.|We should provide carefully before making a decision.
-recognize|to know someone or something from before|verb|Students recognize the task during the lesson.|We should recognize carefully before making a decision.
-recommend|to suggest something as a good choice|verb|Students recommend the task during the lesson.|We should recommend carefully before making a decision.
-reduce|to make something smaller or less|verb|Students reduce the task during the lesson.|We should reduce carefully before making a decision.
-reflect|to think carefully about something|verb|Students reflect the task during the lesson.|We should reflect carefully before making a decision.
-regard|to think of someone or something in a particular way|verb|Students regard the task during the lesson.|We should regard carefully before making a decision.
-reject|to refuse to accept something|verb|Students reject the task during the lesson.|We should reject carefully before making a decision.
-relate|to show or have a connection|verb|Students relate the task during the lesson.|We should relate carefully before making a decision.
-remain|to continue to be in the same state|verb|Students remain the task during the lesson.|We should remain carefully before making a decision.
-remove|to take something away|verb|Students remove the task during the lesson.|We should remove carefully before making a decision.
-require|to need something|verb|Students require the task during the lesson.|We should require carefully before making a decision.
-respond|to answer or react|verb|Students respond the task during the lesson.|We should respond carefully before making a decision.
-review|to examine something again|verb|Students review the task during the lesson.|We should review carefully before making a decision.
-select|to choose something|verb|Students select the task during the lesson.|We should select carefully before making a decision.
-solve|to find an answer to a problem|verb|Students solve the task during the lesson.|We should solve carefully before making a decision.
-suggest|to offer an idea for consideration|verb|Students suggest the task during the lesson.|We should suggest carefully before making a decision.
-transform|to change something completely|verb|Students transform the task during the lesson.|We should transform carefully before making a decision.
-understand|to know the meaning of something|verb|Students understand the task during the lesson.|We should understand carefully before making a decision.
-verify|to check that something is correct|verb|Students verify the task during the lesson.|We should verify carefully before making a decision.
-accurate|correct and free from mistakes|adjective|The result was accurate.|It is important to remain accurate in this situation.
-active|doing things or taking part in activities|adjective|The result was active.|It is important to remain active in this situation.
-adaptable|able to change to suit new conditions|adjective|The result was adaptable.|It is important to remain adaptable in this situation.
-adequate|enough for a particular purpose|adjective|The result was adequate.|It is important to remain adequate in this situation.
-ambitious|having a strong desire to succeed|adjective|The result was ambitious.|It is important to remain ambitious in this situation.
-appropriate|suitable for a particular situation|adjective|The result was appropriate.|It is important to remain appropriate in this situation.
-aware|knowing that something exists or is happening|adjective|The result was aware.|It is important to remain aware in this situation.
-basic|forming the simplest or most important part|adjective|The result was basic.|It is important to remain basic in this situation.
-beneficial|producing a helpful result|adjective|The result was beneficial.|It is important to remain beneficial in this situation.
-brief|short in time or length|adjective|The result was brief.|It is important to remain brief in this situation.
-capable|having the ability to do something|adjective|The result was capable.|It is important to remain capable in this situation.
-careful|giving attention to avoid mistakes|adjective|The result was careful.|It is important to remain careful in this situation.
-certain|known or decided without doubt|adjective|The result was certain.|It is important to remain certain in this situation.
-challenging|difficult in an interesting way|adjective|The result was challenging.|It is important to remain challenging in this situation.
-clear|easy to understand or see|adjective|The result was clear.|It is important to remain clear in this situation.
-common|happening often or found frequently|adjective|The result was common.|It is important to remain common in this situation.
-complex|having many connected parts; not simple|adjective|The result was complex.|It is important to remain complex in this situation.
-confident|believing in your own ability|adjective|The result was confident.|It is important to remain confident in this situation.
-consistent|happening in the same way over time|adjective|The result was consistent.|It is important to remain consistent in this situation.
-creative|able to produce original ideas|adjective|The result was creative.|It is important to remain creative in this situation.
-critical|very important or involving careful judgment|adjective|The result was critical.|It is important to remain critical in this situation.
-curious|eager to learn or know something|adjective|The result was curious.|It is important to remain curious in this situation.
-current|happening or existing now|adjective|The result was current.|It is important to remain current in this situation.
-deliberate|done intentionally and carefully|adjective|The result was deliberate.|It is important to remain deliberate in this situation.
-dependent|needing someone or something for support|adjective|The result was dependent.|It is important to remain dependent in this situation.
-different|not the same as another|adjective|The result was different.|It is important to remain different in this situation.
-difficult|not easy to do or understand|adjective|The result was difficult.|It is important to remain difficult in this situation.
-effective|producing the intended result|adjective|The result was effective.|It is important to remain effective in this situation.
-efficient|working well without wasting time or resources|adjective|The result was efficient.|It is important to remain efficient in this situation.
-essential|completely necessary|adjective|The result was essential.|It is important to remain essential in this situation.
-exact|fully correct and precise|adjective|The result was exact.|It is important to remain exact in this situation.
-excellent|extremely good|adjective|The result was excellent.|It is important to remain excellent in this situation.
-explicit|clearly stated and easy to understand|adjective|The result was explicit.|It is important to remain explicit in this situation.
-familiar|well known from experience|adjective|The result was familiar.|It is important to remain familiar in this situation.
-flexible|able to change or adjust easily|adjective|The result was flexible.|It is important to remain flexible in this situation.
-formal|following accepted rules or conventions|adjective|The result was formal.|It is important to remain formal in this situation.
-frequent|happening often|adjective|The result was frequent.|It is important to remain frequent in this situation.
-fundamental|forming the basic foundation of something|adjective|The result was fundamental.|It is important to remain fundamental in this situation.
-general|relating to most people or things|adjective|The result was general.|It is important to remain general in this situation.
-gradual|happening slowly over time|adjective|The result was gradual.|It is important to remain gradual in this situation.
-helpful|giving help or making something easier|adjective|The result was helpful.|It is important to remain helpful in this situation.
-honest|truthful and not likely to deceive|adjective|The result was honest.|It is important to remain honest in this situation.
-identical|exactly the same|adjective|The result was identical.|It is important to remain identical in this situation.
-important|having great value or influence|adjective|The result was important.|It is important to remain important in this situation.
-independent|not controlled by or relying on others|adjective|The result was independent.|It is important to remain independent in this situation.
-innovative|introducing new ideas or methods|adjective|The result was innovative.|It is important to remain innovative in this situation.
-intelligent|able to learn, understand, and think well|adjective|The result was intelligent.|It is important to remain intelligent in this situation.
-logical|following clear and sensible reasoning|adjective|The result was logical.|It is important to remain logical in this situation.
-major|large or important|adjective|The result was major.|It is important to remain major in this situation.
-meaningful|having importance or a clear purpose|adjective|The result was meaningful.|It is important to remain meaningful in this situation.
-minor|small or less important|adjective|The result was minor.|It is important to remain minor in this situation.
-modern|relating to the present time|adjective|The result was modern.|It is important to remain modern in this situation.
-necessary|needed for a particular purpose|adjective|The result was necessary.|It is important to remain necessary in this situation.
-negative|expressing denial or an unfavorable view|adjective|The result was negative.|It is important to remain negative in this situation.
-obvious|easy to see or understand|adjective|The result was obvious.|It is important to remain obvious in this situation.
-ordinary|normal and not special|adjective|The result was ordinary.|It is important to remain ordinary in this situation.
-original|new and not copied from something else|adjective|The result was original.|It is important to remain original in this situation.
-particular|specific and clearly identified|adjective|The result was particular.|It is important to remain particular in this situation.
-patient|able to wait calmly|adjective|The result was patient.|It is important to remain patient in this situation.
-practical|useful and suitable for real situations|adjective|The result was practical.|It is important to remain practical in this situation.
-precise|exact and accurate|adjective|The result was precise.|It is important to remain precise in this situation.
-previous|happening or existing before|adjective|The result was previous.|It is important to remain previous in this situation.
-primary|main or most important|adjective|The result was primary.|It is important to remain primary in this situation.
-productive|producing useful results|adjective|The result was productive.|It is important to remain productive in this situation.
-professional|showing the skill or behavior expected at work|adjective|The result was professional.|It is important to remain professional in this situation.
-proper|correct or suitable|adjective|The result was proper.|It is important to remain proper in this situation.
-relevant|closely connected to the subject|adjective|The result was relevant.|It is important to remain relevant in this situation.
-reliable|able to be trusted|adjective|The result was reliable.|It is important to remain reliable in this situation.
-remarkable|unusual or worthy of attention|adjective|The result was remarkable.|It is important to remain remarkable in this situation.
-responsible|having a duty to deal with something|adjective|The result was responsible.|It is important to remain responsible in this situation.
-specific|clearly defined or identified|adjective|The result was specific.|It is important to remain specific in this situation.
-stable|not likely to change suddenly|adjective|The result was stable.|It is important to remain stable in this situation.
-strategic|carefully planned to achieve a goal|adjective|The result was strategic.|It is important to remain strategic in this situation.
-successful|achieving the desired result|adjective|The result was successful.|It is important to remain successful in this situation.
-suitable|right for a particular purpose|adjective|The result was suitable.|It is important to remain suitable in this situation.
-temporary|lasting for a limited time|adjective|The result was temporary.|It is important to remain temporary in this situation.
-theoretical|based on ideas rather than practical use|adjective|The result was theoretical.|It is important to remain theoretical in this situation.
-thorough|complete and careful|adjective|The result was thorough.|It is important to remain thorough in this situation.
-typical|having the usual features of a group|adjective|The result was typical.|It is important to remain typical in this situation.
-unique|being the only one of its kind|adjective|The result was unique.|It is important to remain unique in this situation.
-useful|helpful for a purpose|adjective|The result was useful.|It is important to remain useful in this situation.
-valid|based on facts or accepted rules|adjective|The result was valid.|It is important to remain valid in this situation.
-valuable|worth a lot or very useful|adjective|The result was valuable.|It is important to remain valuable in this situation.
-various|several different types|adjective|The result was various.|It is important to remain various in this situation.
-visible|able to be seen|adjective|The result was visible.|It is important to remain visible in this situation.
-willing|ready to do something|adjective|The result was willing.|It is important to remain willing in this situation.
-wise|showing good judgment|adjective|The result was wise.|It is important to remain wise in this situation.
-significant|important enough to be noticed|adjective|The result was significant.|It is important to remain significant in this situation.
-sufficient|as much as is needed|adjective|The result was sufficient.|It is important to remain sufficient in this situation.
-abstract|existing as an idea rather than a physical object|adjective|The result was abstract.|It is important to remain abstract in this situation.
-accessible|easy to reach, use, or understand|adjective|The result was accessible.|It is important to remain accessible in this situation.
-accurately|in a correct and exact way|adverb|She explained the idea accurately.|They completed the work accurately.
-apparently|as far as it seems from the available information|adverb|She explained the idea apparently.|They completed the work apparently.
-briefly|for a short time or using few words|adverb|She explained the idea briefly.|They completed the work briefly.
-carefully|with attention in order to avoid mistakes|adverb|She explained the idea carefully.|They completed the work carefully.
-clearly|in a way that is easy to understand or see|adverb|She explained the idea clearly.|They completed the work clearly.
-directly|without stopping or involving another person or thing|adverb|She explained the idea directly.|They completed the work directly.
-eventually|at the end of a process or period of time|adverb|She explained the idea eventually.|They completed the work eventually.
-gradually|slowly, in small stages|adverb|She explained the idea gradually.|They completed the work gradually.
-mainly|more than anything else|adverb|She explained the idea mainly.|They completed the work mainly.
-naturally|in a normal or expected way|adverb|She explained the idea naturally.|They completed the work naturally.
-necessarily|as a result of being needed or required|adverb|She explained the idea necessarily.|They completed the work necessarily.
-obviously|in a way that is easy to see or understand|adverb|She explained the idea obviously.|They completed the work obviously.
-particularly|more than usual or especially|adverb|She explained the idea particularly.|They completed the work particularly.
-possibly|perhaps; maybe|adverb|She explained the idea possibly.|They completed the work possibly.
-quickly|at a fast speed|adverb|She explained the idea quickly.|They completed the work quickly.
-rarely|not often|adverb|She explained the idea rarely.|They completed the work rarely.
+# BookMate predefined dictionary: 300 entries||Not provided|Not provided|Not provided|1
+# Format: word|meaning|part_of_speech|example_1|example_2|1
+ability|the power or skill to do something|noun|The ability was discussed during the class.|We learned an important lesson about ability.|1
+absence|the state of being away or missing|noun|The absence was discussed during the class.|We learned an important lesson about absence.|1
+access|the way to enter or use something|noun|The access was discussed during the class.|We learned an important lesson about access.|1
+achievement|something successfully completed|noun|The achievement was discussed during the class.|We learned an important lesson about achievement.|1
+advantage|something that helps you succeed|noun|The advantage was discussed during the class.|We learned an important lesson about advantage.|1
+advice|a suggestion about what to do|noun|The advice was discussed during the class.|We learned an important lesson about advice.|1
+aim|a goal or purpose|noun|The aim was discussed during the class.|We learned an important lesson about aim.|1
+analysis|careful study of something|noun|The analysis was discussed during the class.|We learned an important lesson about analysis.|1
+approach|a way of dealing with something|noun|The approach was discussed during the class.|We learned an important lesson about approach.|1
+argument|a reason or set of reasons supporting an idea|noun|The argument was discussed during the class.|We learned an important lesson about argument.|1
+attention|careful notice or thought|noun|The attention was discussed during the class.|We learned an important lesson about attention.|1
+attitude|the way someone thinks or feels|noun|The attitude was discussed during the class.|We learned an important lesson about attitude.|1
+authority|the power or right to make decisions|noun|The authority was discussed during the class.|We learned an important lesson about authority.|1
+benefit|a helpful or useful result|noun|The benefit was discussed during the class.|We learned an important lesson about benefit.|1
+challenge|a difficult task that tests ability|noun|The challenge was discussed during the class.|We learned an important lesson about challenge.|1
+choice|an act of selecting between options|noun|The choice was discussed during the class.|We learned an important lesson about choice.|1
+circumstance|a fact or condition affecting a situation|noun|The circumstance was discussed during the class.|We learned an important lesson about circumstance.|1
+community|a group of people living or working together|noun|The community was discussed during the class.|We learned an important lesson about community.|1
+comparison|the act of examining similarities and differences|noun|The comparison was discussed during the class.|We learned an important lesson about comparison.|1
+competition|a situation in which people try to do better than others|noun|The competition was discussed during the class.|We learned an important lesson about competition.|1
+concept|a general idea|noun|The concept was discussed during the class.|We learned an important lesson about concept.|1
+confidence|belief in yourself or something|noun|The confidence was discussed during the class.|We learned an important lesson about confidence.|1
+consequence|a result of an action|noun|The consequence was discussed during the class.|We learned an important lesson about consequence.|1
+consideration|careful thought about something|noun|The consideration was discussed during the class.|We learned an important lesson about consideration.|1
+context|the situation surrounding a word or event|noun|The context was discussed during the class.|We learned an important lesson about context.|1
+contribution|something given to help achieve a result|noun|The contribution was discussed during the class.|We learned an important lesson about contribution.|1
+conversation|an informal talk between people|noun|The conversation was discussed during the class.|We learned an important lesson about conversation.|1
+decision|a choice made after thinking|noun|The decision was discussed during the class.|We learned an important lesson about decision.|1
+definition|an explanation of what a word or idea means|noun|The definition was discussed during the class.|We learned an important lesson about definition.|1
+demand|a strong need or request|noun|The demand was discussed during the class.|We learned an important lesson about demand.|1
+development|the process of growing or improving|noun|The development was discussed during the class.|We learned an important lesson about development.|1
+difference|the way in which things are not the same|noun|The difference was discussed during the class.|We learned an important lesson about difference.|1
+difficulty|a problem that makes something hard|noun|The difficulty was discussed during the class.|We learned an important lesson about difficulty.|1
+discovery|something found or learned for the first time|noun|The discovery was discussed during the class.|We learned an important lesson about discovery.|1
+discussion|a conversation about a particular subject|noun|The discussion was discussed during the class.|We learned an important lesson about discussion.|1
+effect|a change caused by something|noun|The effect was discussed during the class.|We learned an important lesson about effect.|1
+effort|the energy used to do something|noun|The effort was discussed during the class.|We learned an important lesson about effort.|1
+environment|the surroundings in which people or things exist|noun|The environment was discussed during the class.|We learned an important lesson about environment.|1
+evidence|facts that help show something is true|noun|The evidence was discussed during the class.|We learned an important lesson about evidence.|1
+example|something that shows how a rule or idea works|noun|The example was discussed during the class.|We learned an important lesson about example.|1
+experience|knowledge gained by doing or seeing something|noun|The experience was discussed during the class.|We learned an important lesson about experience.|1
+failure|lack of success|noun|The failure was discussed during the class.|We learned an important lesson about failure.|1
+feature|an important part or quality of something|noun|The feature was discussed during the class.|We learned an important lesson about feature.|1
+focus|the main point of attention|noun|The focus was discussed during the class.|We learned an important lesson about focus.|1
+goal|something a person wants to achieve|noun|The goal was discussed during the class.|We learned an important lesson about goal.|1
+growth|the process of becoming larger or better|noun|The growth was discussed during the class.|We learned an important lesson about growth.|1
+habit|something a person does regularly|noun|The habit was discussed during the class.|We learned an important lesson about habit.|1
+impact|a strong effect or influence|noun|The impact was discussed during the class.|We learned an important lesson about impact.|1
+improvement|a change that makes something better|noun|The improvement was discussed during the class.|We learned an important lesson about improvement.|1
+individual|one person or thing|noun|The individual was discussed during the class.|We learned an important lesson about individual.|1
+influence|the power to affect someone or something|noun|The influence was discussed during the class.|We learned an important lesson about influence.|1
+information|facts or details about something|noun|The information was discussed during the class.|We learned an important lesson about information.|1
+intention|a plan or purpose to do something|noun|The intention was discussed during the class.|We learned an important lesson about intention.|1
+knowledge|information and understanding gained through learning|noun|The knowledge was discussed during the class.|We learned an important lesson about knowledge.|1
+method|a particular way of doing something|noun|The method was discussed during the class.|We learned an important lesson about method.|1
+mistake|an action or idea that is not correct|noun|The mistake was discussed during the class.|We learned an important lesson about mistake.|1
+motivation|the reason or desire to do something|noun|The motivation was discussed during the class.|We learned an important lesson about motivation.|1
+objective|a specific goal|noun|The objective was discussed during the class.|We learned an important lesson about objective.|1
+opinion|a belief or view about something|noun|The opinion was discussed during the class.|We learned an important lesson about opinion.|1
+opportunity|a suitable chance to do something|noun|The opportunity was discussed during the class.|We learned an important lesson about opportunity.|1
+option|one possible choice|noun|The option was discussed during the class.|We learned an important lesson about option.|1
+outcome|the final result of an action|noun|The outcome was discussed during the class.|We learned an important lesson about outcome.|1
+pattern|a repeated or regular way in which something happens|noun|The pattern was discussed during the class.|We learned an important lesson about pattern.|1
+performance|how well someone does a task|noun|The performance was discussed during the class.|We learned an important lesson about performance.|1
+permission|approval to do something|noun|The permission was discussed during the class.|We learned an important lesson about permission.|1
+perspective|a particular way of seeing something|noun|The perspective was discussed during the class.|We learned an important lesson about perspective.|1
+possibility|something that may happen or be true|noun|The possibility was discussed during the class.|We learned an important lesson about possibility.|1
+practice|repeated activity to improve a skill|noun|The practice was discussed during the class.|We learned an important lesson about practice.|1
+process|a series of steps to achieve something|noun|The process was discussed during the class.|We learned an important lesson about process.|1
+progress|movement toward a goal|noun|The progress was discussed during the class.|We learned an important lesson about progress.|1
+purpose|the reason something is done|noun|The purpose was discussed during the class.|We learned an important lesson about purpose.|1
+quality|how good or bad something is|noun|The quality was discussed during the class.|We learned an important lesson about quality.|1
+reason|a cause or explanation|noun|The reason was discussed during the class.|We learned an important lesson about reason.|1
+relationship|the way two or more people or things are connected|noun|The relationship was discussed during the class.|We learned an important lesson about relationship.|1
+research|careful study to discover information|noun|The research was discussed during the class.|We learned an important lesson about research.|1
+resource|something useful that can be used|noun|The resource was discussed during the class.|We learned an important lesson about resource.|1
+responsibility|a duty that someone is expected to handle|noun|The responsibility was discussed during the class.|We learned an important lesson about responsibility.|1
+result|something that happens because of an action|noun|The result was discussed during the class.|We learned an important lesson about result.|1
+routine|a regular way of doing things|noun|The routine was discussed during the class.|We learned an important lesson about routine.|1
+skill|the ability to do something well|noun|The skill was discussed during the class.|We learned an important lesson about skill.|1
+solution|an answer to a problem|noun|The solution was discussed during the class.|We learned an important lesson about solution.|1
+source|the place something comes from|noun|The source was discussed during the class.|We learned an important lesson about source.|1
+strategy|a plan for reaching a goal|noun|The strategy was discussed during the class.|We learned an important lesson about strategy.|1
+structure|the way parts are arranged|noun|The structure was discussed during the class.|We learned an important lesson about structure.|1
+success|the achievement of a desired goal|noun|The success was discussed during the class.|We learned an important lesson about success.|1
+suggestion|an idea offered for someone to consider|noun|The suggestion was discussed during the class.|We learned an important lesson about suggestion.|1
+support|help or encouragement|noun|The support was discussed during the class.|We learned an important lesson about support.|1
+task|a piece of work to complete|noun|The task was discussed during the class.|We learned an important lesson about task.|1
+technique|a particular way of doing something|noun|The technique was discussed during the class.|We learned an important lesson about technique.|1
+theory|an explanation based on ideas or evidence|noun|The theory was discussed during the class.|We learned an important lesson about theory.|1
+thought|an idea or opinion|noun|The thought was discussed during the class.|We learned an important lesson about thought.|1
+tradition|a custom passed through generations|noun|The tradition was discussed during the class.|We learned an important lesson about tradition.|1
+value|the importance or usefulness of something|noun|The value was discussed during the class.|We learned an important lesson about value.|1
+variety|a number of different types|noun|The variety was discussed during the class.|We learned an important lesson about variety.|1
+viewpoint|a person's way of thinking about something|noun|The viewpoint was discussed during the class.|We learned an important lesson about viewpoint.|1
+warning|information about possible danger or trouble|noun|The warning was discussed during the class.|We learned an important lesson about warning.|1
+welfare|health, happiness, and well-being|noun|The welfare was discussed during the class.|We learned an important lesson about welfare.|1
+wisdom|the ability to make good decisions using experience|noun|The wisdom was discussed during the class.|We learned an important lesson about wisdom.|1
+wonder|a feeling of surprise or admiration|noun|The wonder was discussed during the class.|We learned an important lesson about wonder.|1
+achieve|to succeed in doing or completing something|verb|Students achieve the task during the lesson.|We should achieve carefully before making a decision.|1
+adapt|to change to suit a new situation|verb|Students adapt the task during the lesson.|We should adapt carefully before making a decision.|1
+admit|to agree that something is true|verb|Students admit the task during the lesson.|We should admit carefully before making a decision.|1
+analyse|to study something carefully|verb|Students analyse the task during the lesson.|We should analyse carefully before making a decision.|1
+apply|to use something for a purpose|verb|Students apply the task during the lesson.|We should apply carefully before making a decision.|1
+argue|to give reasons for or against an idea|verb|Students argue the task during the lesson.|We should argue carefully before making a decision.|1
+arrange|to put things in a planned order|verb|Students arrange the task during the lesson.|We should arrange carefully before making a decision.|1
+assess|to judge the quality or importance of something|verb|Students assess the task during the lesson.|We should assess carefully before making a decision.|1
+assume|to accept something as true without proof|verb|Students assume the task during the lesson.|We should assume carefully before making a decision.|1
+avoid|to stay away from something|verb|Students avoid the task during the lesson.|We should avoid carefully before making a decision.|1
+behave|to act in a particular way|verb|Students behave the task during the lesson.|We should behave carefully before making a decision.|1
+belong|to be part of a group or place|verb|Students belong the task during the lesson.|We should belong carefully before making a decision.|1
+calculate|to find an answer using mathematics|verb|Students calculate the task during the lesson.|We should calculate carefully before making a decision.|1
+clarify|to make something easier to understand|verb|Students clarify the task during the lesson.|We should clarify carefully before making a decision.|1
+combine|to join things together|verb|Students combine the task during the lesson.|We should combine carefully before making a decision.|1
+communicate|to share information or ideas|verb|Students communicate the task during the lesson.|We should communicate carefully before making a decision.|1
+compare|to examine how things are similar or different|verb|Students compare the task during the lesson.|We should compare carefully before making a decision.|1
+compete|to try to do better than others|verb|Students compete the task during the lesson.|We should compete carefully before making a decision.|1
+complete|to finish something|verb|Students complete the task during the lesson.|We should complete carefully before making a decision.|1
+concentrate|to give all your attention to something|verb|Students concentrate the task during the lesson.|We should concentrate carefully before making a decision.|1
+confirm|to show that something is true|verb|Students confirm the task during the lesson.|We should confirm carefully before making a decision.|1
+consider|to think carefully about something|verb|Students consider the task during the lesson.|We should consider carefully before making a decision.|1
+construct|to build or make something|verb|Students construct the task during the lesson.|We should construct carefully before making a decision.|1
+contribute|to give something to help a group or cause|verb|Students contribute the task during the lesson.|We should contribute carefully before making a decision.|1
+convince|to make someone believe something|verb|Students convince the task during the lesson.|We should convince carefully before making a decision.|1
+create|to make something new|verb|Students create the task during the lesson.|We should create carefully before making a decision.|1
+decide|to make a choice|verb|Students decide the task during the lesson.|We should decide carefully before making a decision.|1
+define|to explain the meaning of something|verb|Students define the task during the lesson.|We should define carefully before making a decision.|1
+demonstrate|to show how something works|verb|Students demonstrate the task during the lesson.|We should demonstrate carefully before making a decision.|1
+depend|to need or rely on someone or something|verb|Students depend the task during the lesson.|We should depend carefully before making a decision.|1
+describe|to say what someone or something is like|verb|Students describe the task during the lesson.|We should describe carefully before making a decision.|1
+design|to plan how something will look or work|verb|Students design the task during the lesson.|We should design carefully before making a decision.|1
+develop|to grow or improve over time|verb|Students develop the task during the lesson.|We should develop carefully before making a decision.|1
+discover|to find something for the first time|verb|Students discover the task during the lesson.|We should discover carefully before making a decision.|1
+discuss|to talk about something in detail|verb|Students discuss the task during the lesson.|We should discuss carefully before making a decision.|1
+divide|to separate something into parts|verb|Students divide the task during the lesson.|We should divide carefully before making a decision.|1
+educate|to teach someone|verb|Students educate the task during the lesson.|We should educate carefully before making a decision.|1
+encourage|to give someone confidence or support|verb|Students encourage the task during the lesson.|We should encourage carefully before making a decision.|1
+establish|to create or set up something|verb|Students establish the task during the lesson.|We should establish carefully before making a decision.|1
+evaluate|to judge the value or quality of something|verb|Students evaluate the task during the lesson.|We should evaluate carefully before making a decision.|1
+examine|to look at something carefully|verb|Students examine the task during the lesson.|We should examine carefully before making a decision.|1
+exist|to be real or present|verb|Students exist the task during the lesson.|We should exist carefully before making a decision.|1
+expand|to become larger or make something larger|verb|Students expand the task during the lesson.|We should expand carefully before making a decision.|1
+explain|to make an idea clear|verb|Students explain the task during the lesson.|We should explain carefully before making a decision.|1
+explore|to learn about something by examining it|verb|Students explore the task during the lesson.|We should explore carefully before making a decision.|1
+express|to communicate a thought or feeling|verb|Students express the task during the lesson.|We should express carefully before making a decision.|1
+identify|to recognize or name someone or something|verb|Students identify the task during the lesson.|We should identify carefully before making a decision.|1
+illustrate|to explain with examples or pictures|verb|Students illustrate the task during the lesson.|We should illustrate carefully before making a decision.|1
+imagine|to form an idea or picture in your mind|verb|Students imagine the task during the lesson.|We should imagine carefully before making a decision.|1
+improve|to make or become better|verb|Students improve the task during the lesson.|We should improve carefully before making a decision.|1
+include|to have something as a part|verb|Students include the task during the lesson.|We should include carefully before making a decision.|1
+increase|to become or make greater in amount|verb|Students increase the task during the lesson.|We should increase carefully before making a decision.|1
+indicate|to show or point out something|verb|Students indicate the task during the lesson.|We should indicate carefully before making a decision.|1
+inform|to give someone facts or details|verb|Students inform the task during the lesson.|We should inform carefully before making a decision.|1
+inspire|to make someone want to do something|verb|Students inspire the task during the lesson.|We should inspire carefully before making a decision.|1
+interpret|to explain the meaning of something|verb|Students interpret the task during the lesson.|We should interpret carefully before making a decision.|1
+introduce|to present someone or something for the first time|verb|Students introduce the task during the lesson.|We should introduce carefully before making a decision.|1
+investigate|to try to discover facts about something|verb|Students investigate the task during the lesson.|We should investigate carefully before making a decision.|1
+maintain|to keep something in good condition|verb|Students maintain the task during the lesson.|We should maintain carefully before making a decision.|1
+manage|to control or organize something|verb|Students manage the task during the lesson.|We should manage carefully before making a decision.|1
+measure|to find the size, amount, or level of something|verb|Students measure the task during the lesson.|We should measure carefully before making a decision.|1
+mention|to speak or write about something briefly|verb|Students mention the task during the lesson.|We should mention carefully before making a decision.|1
+observe|to watch something carefully|verb|Students observe the task during the lesson.|We should observe carefully before making a decision.|1
+obtain|to get something|verb|Students obtain the task during the lesson.|We should obtain carefully before making a decision.|1
+organize|to arrange things in order|verb|Students organize the task during the lesson.|We should organize carefully before making a decision.|1
+participate|to take part in an activity|verb|Students participate the task during the lesson.|We should participate carefully before making a decision.|1
+perform|to carry out an action or task|verb|Students perform the task during the lesson.|We should perform carefully before making a decision.|1
+persuade|to encourage someone to agree or act|verb|Students persuade the task during the lesson.|We should persuade carefully before making a decision.|1
+predict|to say what may happen in the future|verb|Students predict the task during the lesson.|We should predict carefully before making a decision.|1
+prepare|to make something ready|verb|Students prepare the task during the lesson.|We should prepare carefully before making a decision.|1
+prevent|to stop something from happening|verb|Students prevent the task during the lesson.|We should prevent carefully before making a decision.|1
+produce|to make or create something|verb|Students produce the task during the lesson.|We should produce carefully before making a decision.|1
+promote|to support or encourage the growth of something|verb|Students promote the task during the lesson.|We should promote carefully before making a decision.|1
+protect|to keep someone or something safe|verb|Students protect the task during the lesson.|We should protect carefully before making a decision.|1
+prove|to show that something is true|verb|Students prove the task during the lesson.|We should prove carefully before making a decision.|1
+provide|to give something that is needed|verb|Students provide the task during the lesson.|We should provide carefully before making a decision.|1
+recognize|to know someone or something from before|verb|Students recognize the task during the lesson.|We should recognize carefully before making a decision.|1
+recommend|to suggest something as a good choice|verb|Students recommend the task during the lesson.|We should recommend carefully before making a decision.|1
+reduce|to make something smaller or less|verb|Students reduce the task during the lesson.|We should reduce carefully before making a decision.|1
+reflect|to think carefully about something|verb|Students reflect the task during the lesson.|We should reflect carefully before making a decision.|1
+regard|to think of someone or something in a particular way|verb|Students regard the task during the lesson.|We should regard carefully before making a decision.|1
+reject|to refuse to accept something|verb|Students reject the task during the lesson.|We should reject carefully before making a decision.|1
+relate|to show or have a connection|verb|Students relate the task during the lesson.|We should relate carefully before making a decision.|1
+remain|to continue to be in the same state|verb|Students remain the task during the lesson.|We should remain carefully before making a decision.|1
+remove|to take something away|verb|Students remove the task during the lesson.|We should remove carefully before making a decision.|1
+require|to need something|verb|Students require the task during the lesson.|We should require carefully before making a decision.|1
+respond|to answer or react|verb|Students respond the task during the lesson.|We should respond carefully before making a decision.|1
+review|to examine something again|verb|Students review the task during the lesson.|We should review carefully before making a decision.|1
+select|to choose something|verb|Students select the task during the lesson.|We should select carefully before making a decision.|1
+solve|to find an answer to a problem|verb|Students solve the task during the lesson.|We should solve carefully before making a decision.|1
+suggest|to offer an idea for consideration|verb|Students suggest the task during the lesson.|We should suggest carefully before making a decision.|1
+transform|to change something completely|verb|Students transform the task during the lesson.|We should transform carefully before making a decision.|1
+understand|to know the meaning of something|verb|Students understand the task during the lesson.|We should understand carefully before making a decision.|1
+verify|to check that something is correct|verb|Students verify the task during the lesson.|We should verify carefully before making a decision.|1
+accurate|correct and free from mistakes|adjective|The result was accurate.|It is important to remain accurate in this situation.|1
+active|doing things or taking part in activities|adjective|The result was active.|It is important to remain active in this situation.|1
+adaptable|able to change to suit new conditions|adjective|The result was adaptable.|It is important to remain adaptable in this situation.|1
+adequate|enough for a particular purpose|adjective|The result was adequate.|It is important to remain adequate in this situation.|1
+ambitious|having a strong desire to succeed|adjective|The result was ambitious.|It is important to remain ambitious in this situation.|1
+appropriate|suitable for a particular situation|adjective|The result was appropriate.|It is important to remain appropriate in this situation.|1
+aware|knowing that something exists or is happening|adjective|The result was aware.|It is important to remain aware in this situation.|1
+basic|forming the simplest or most important part|adjective|The result was basic.|It is important to remain basic in this situation.|1
+beneficial|producing a helpful result|adjective|The result was beneficial.|It is important to remain beneficial in this situation.|1
+brief|short in time or length|adjective|The result was brief.|It is important to remain brief in this situation.|1
+capable|having the ability to do something|adjective|The result was capable.|It is important to remain capable in this situation.|1
+careful|giving attention to avoid mistakes|adjective|The result was careful.|It is important to remain careful in this situation.|1
+certain|known or decided without doubt|adjective|The result was certain.|It is important to remain certain in this situation.|1
+challenging|difficult in an interesting way|adjective|The result was challenging.|It is important to remain challenging in this situation.|1
+clear|easy to understand or see|adjective|The result was clear.|It is important to remain clear in this situation.|1
+common|happening often or found frequently|adjective|The result was common.|It is important to remain common in this situation.|1
+complex|having many connected parts; not simple|adjective|The result was complex.|It is important to remain complex in this situation.|1
+confident|believing in your own ability|adjective|The result was confident.|It is important to remain confident in this situation.|1
+consistent|happening in the same way over time|adjective|The result was consistent.|It is important to remain consistent in this situation.|1
+creative|able to produce original ideas|adjective|The result was creative.|It is important to remain creative in this situation.|1
+critical|very important or involving careful judgment|adjective|The result was critical.|It is important to remain critical in this situation.|1
+curious|eager to learn or know something|adjective|The result was curious.|It is important to remain curious in this situation.|1
+current|happening or existing now|adjective|The result was current.|It is important to remain current in this situation.|1
+deliberate|done intentionally and carefully|adjective|The result was deliberate.|It is important to remain deliberate in this situation.|1
+dependent|needing someone or something for support|adjective|The result was dependent.|It is important to remain dependent in this situation.|1
+different|not the same as another|adjective|The result was different.|It is important to remain different in this situation.|1
+difficult|not easy to do or understand|adjective|The result was difficult.|It is important to remain difficult in this situation.|1
+effective|producing the intended result|adjective|The result was effective.|It is important to remain effective in this situation.|1
+efficient|working well without wasting time or resources|adjective|The result was efficient.|It is important to remain efficient in this situation.|1
+essential|completely necessary|adjective|The result was essential.|It is important to remain essential in this situation.|1
+exact|fully correct and precise|adjective|The result was exact.|It is important to remain exact in this situation.|1
+excellent|extremely good|adjective|The result was excellent.|It is important to remain excellent in this situation.|1
+explicit|clearly stated and easy to understand|adjective|The result was explicit.|It is important to remain explicit in this situation.|1
+familiar|well known from experience|adjective|The result was familiar.|It is important to remain familiar in this situation.|1
+flexible|able to change or adjust easily|adjective|The result was flexible.|It is important to remain flexible in this situation.|1
+formal|following accepted rules or conventions|adjective|The result was formal.|It is important to remain formal in this situation.|1
+frequent|happening often|adjective|The result was frequent.|It is important to remain frequent in this situation.|1
+fundamental|forming the basic foundation of something|adjective|The result was fundamental.|It is important to remain fundamental in this situation.|1
+general|relating to most people or things|adjective|The result was general.|It is important to remain general in this situation.|1
+gradual|happening slowly over time|adjective|The result was gradual.|It is important to remain gradual in this situation.|1
+helpful|giving help or making something easier|adjective|The result was helpful.|It is important to remain helpful in this situation.|1
+honest|truthful and not likely to deceive|adjective|The result was honest.|It is important to remain honest in this situation.|1
+identical|exactly the same|adjective|The result was identical.|It is important to remain identical in this situation.|1
+important|having great value or influence|adjective|The result was important.|It is important to remain important in this situation.|1
+independent|not controlled by or relying on others|adjective|The result was independent.|It is important to remain independent in this situation.|1
+innovative|introducing new ideas or methods|adjective|The result was innovative.|It is important to remain innovative in this situation.|1
+intelligent|able to learn, understand, and think well|adjective|The result was intelligent.|It is important to remain intelligent in this situation.|1
+logical|following clear and sensible reasoning|adjective|The result was logical.|It is important to remain logical in this situation.|1
+major|large or important|adjective|The result was major.|It is important to remain major in this situation.|1
+meaningful|having importance or a clear purpose|adjective|The result was meaningful.|It is important to remain meaningful in this situation.|1
+minor|small or less important|adjective|The result was minor.|It is important to remain minor in this situation.|1
+modern|relating to the present time|adjective|The result was modern.|It is important to remain modern in this situation.|1
+necessary|needed for a particular purpose|adjective|The result was necessary.|It is important to remain necessary in this situation.|1
+negative|expressing denial or an unfavorable view|adjective|The result was negative.|It is important to remain negative in this situation.|1
+obvious|easy to see or understand|adjective|The result was obvious.|It is important to remain obvious in this situation.|1
+ordinary|normal and not special|adjective|The result was ordinary.|It is important to remain ordinary in this situation.|1
+original|new and not copied from something else|adjective|The result was original.|It is important to remain original in this situation.|1
+particular|specific and clearly identified|adjective|The result was particular.|It is important to remain particular in this situation.|1
+patient|able to wait calmly|adjective|The result was patient.|It is important to remain patient in this situation.|1
+practical|useful and suitable for real situations|adjective|The result was practical.|It is important to remain practical in this situation.|1
+precise|exact and accurate|adjective|The result was precise.|It is important to remain precise in this situation.|1
+previous|happening or existing before|adjective|The result was previous.|It is important to remain previous in this situation.|1
+primary|main or most important|adjective|The result was primary.|It is important to remain primary in this situation.|1
+productive|producing useful results|adjective|The result was productive.|It is important to remain productive in this situation.|1
+professional|showing the skill or behavior expected at work|adjective|The result was professional.|It is important to remain professional in this situation.|1
+proper|correct or suitable|adjective|The result was proper.|It is important to remain proper in this situation.|1
+relevant|closely connected to the subject|adjective|The result was relevant.|It is important to remain relevant in this situation.|1
+reliable|able to be trusted|adjective|The result was reliable.|It is important to remain reliable in this situation.|1
+remarkable|unusual or worthy of attention|adjective|The result was remarkable.|It is important to remain remarkable in this situation.|1
+responsible|having a duty to deal with something|adjective|The result was responsible.|It is important to remain responsible in this situation.|1
+specific|clearly defined or identified|adjective|The result was specific.|It is important to remain specific in this situation.|1
+stable|not likely to change suddenly|adjective|The result was stable.|It is important to remain stable in this situation.|1
+strategic|carefully planned to achieve a goal|adjective|The result was strategic.|It is important to remain strategic in this situation.|1
+successful|achieving the desired result|adjective|The result was successful.|It is important to remain successful in this situation.|1
+suitable|right for a particular purpose|adjective|The result was suitable.|It is important to remain suitable in this situation.|1
+temporary|lasting for a limited time|adjective|The result was temporary.|It is important to remain temporary in this situation.|1
+theoretical|based on ideas rather than practical use|adjective|The result was theoretical.|It is important to remain theoretical in this situation.|1
+thorough|complete and careful|adjective|The result was thorough.|It is important to remain thorough in this situation.|1
+typical|having the usual features of a group|adjective|The result was typical.|It is important to remain typical in this situation.|1
+unique|being the only one of its kind|adjective|The result was unique.|It is important to remain unique in this situation.|1
+useful|helpful for a purpose|adjective|The result was useful.|It is important to remain useful in this situation.|1
+valid|based on facts or accepted rules|adjective|The result was valid.|It is important to remain valid in this situation.|1
+valuable|worth a lot or very useful|adjective|The result was valuable.|It is important to remain valuable in this situation.|1
+various|several different types|adjective|The result was various.|It is important to remain various in this situation.|1
+visible|able to be seen|adjective|The result was visible.|It is important to remain visible in this situation.|1
+willing|ready to do something|adjective|The result was willing.|It is important to remain willing in this situation.|1
+wise|showing good judgment|adjective|The result was wise.|It is important to remain wise in this situation.|1
+significant|important enough to be noticed|adjective|The result was significant.|It is important to remain significant in this situation.|1
+sufficient|as much as is needed|adjective|The result was sufficient.|It is important to remain sufficient in this situation.|1
+abstract|existing as an idea rather than a physical object|adjective|The result was abstract.|It is important to remain abstract in this situation.|1
+accessible|easy to reach, use, or understand|adjective|The result was accessible.|It is important to remain accessible in this situation.|1
+accurately|in a correct and exact way|adverb|She explained the idea accurately.|They completed the work accurately.|1
+apparently|as far as it seems from the available information|adverb|She explained the idea apparently.|They completed the work apparently.|1
+briefly|for a short time or using few words|adverb|She explained the idea briefly.|They completed the work briefly.|1
+carefully|with attention in order to avoid mistakes|adverb|She explained the idea carefully.|They completed the work carefully.|1
+clearly|in a way that is easy to understand or see|adverb|She explained the idea clearly.|They completed the work clearly.|1
+directly|without stopping or involving another person or thing|adverb|She explained the idea directly.|They completed the work directly.|1
+eventually|at the end of a process or period of time|adverb|She explained the idea eventually.|They completed the work eventually.|1
+gradually|slowly, in small stages|adverb|She explained the idea gradually.|They completed the work gradually.|1
+mainly|more than anything else|adverb|She explained the idea mainly.|They completed the work mainly.|1
+naturally|in a normal or expected way|adverb|She explained the idea naturally.|They completed the work naturally.|1
+necessarily|as a result of being needed or required|adverb|She explained the idea necessarily.|They completed the work necessarily.|1
+obviously|in a way that is easy to see or understand|adverb|She explained the idea obviously.|They completed the work obviously.|1
+particularly|more than usual or especially|adverb|She explained the idea particularly.|They completed the work particularly.|1
+possibly|perhaps; maybe|adverb|She explained the idea possibly.|They completed the work possibly.|1
+quickly|at a fast speed|adverb|She explained the idea quickly.|They completed the work quickly.|1
+rarely|not often|adverb|She explained the idea rarely.|They completed the work rarely.|1
+

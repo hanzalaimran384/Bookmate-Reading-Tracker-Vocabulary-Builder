@@ -83,3 +83,168 @@ bool loadBookVocabulary(Book &book)
     return true;
 }
 
+bool loadBooks(Book books[], int &bookCount)
+{
+    ifstream fin(BOOKS_FILE.c_str());
+
+    bookCount = 0;
+
+    if (!fin)
+    {
+        // It is normal for this file not to exist on the first run.
+        return true;
+    }
+
+    string line;
+
+    while (getline(fin, line) && bookCount < MAX_BOOKS)
+    {
+        if (line.empty() || line[0] == '#')
+        {
+            continue;
+        }
+
+        string fields[4];
+        size_t separator;
+        bool validRecord = true;
+
+        for (int i = 0; i < 3; i++)
+        {
+            separator = line.find('|');
+
+            if (separator == string::npos)
+            {
+                validRecord = false;
+                break;
+            }
+
+            fields[i] = line.substr(0, separator);
+            line = line.substr(separator + 1);
+        }
+
+        if (!validRecord)
+        {
+            continue;
+        }
+
+        fields[3] = line;
+
+        try
+        {
+            books[bookCount].id = stoi(fields[0]);
+            books[bookCount].title = fields[1];
+            books[bookCount].totalPages = stoi(fields[2]);
+            books[bookCount].pagesRead = stoi(fields[3]);
+        }
+        catch (...)
+        {
+            continue;
+        }
+
+        if (books[bookCount].totalPages <= 0)
+        {
+            continue;
+        }
+
+        if (books[bookCount].pagesRead < 0)
+        {
+            books[bookCount].pagesRead = 0;
+        }
+
+        if (books[bookCount].pagesRead >
+            books[bookCount].totalPages)
+        {
+            books[bookCount].pagesRead =
+                books[bookCount].totalPages;
+        }
+
+        books[bookCount].learnedCount = 0;
+        loadBookVocabulary(books[bookCount]);
+        bookCount++;
+    }
+
+    fin.close();
+    return true;
+}
+
+bool saveBooks(const Book books[], int bookCount)
+{
+    ofstream fout(BOOKS_FILE.c_str());
+
+    if (!fout)
+    {
+        cout << "Could not save books file." << endl;
+        return false;
+    }
+
+    fout << "# id|title|total_pages|pages_read" << endl;
+
+    for (int i = 0; i < bookCount; i++)
+    {
+        fout << books[i].id << "|"
+             << books[i].title << "|"
+             << books[i].totalPages << "|"
+             << books[i].pagesRead << endl;
+
+        saveBookVocabulary(books[i]);
+    }
+
+    fout.close();
+    return true;
+}
+
+void addBook(Book books[], int &bookCount)
+{
+    if (bookCount >= MAX_BOOKS)
+    {
+        cout << "You cannot add more than "
+             << MAX_BOOKS << " books." << endl;
+        return;
+    }
+
+    Book newBook;
+
+    newBook.id = 1;
+    for (int i = 0; i < bookCount; i++)
+    {
+        if (books[i].id >= newBook.id)
+        {
+            newBook.id = books[i].id + 1;
+        }
+    }
+
+    cout << "Enter book title: ";
+    getline(cin, newBook.title);
+
+    if (newBook.title.empty() || newBook.title.find('|') != string::npos)
+    {
+        cout << "Invalid title. Title cannot be empty or contain |." << endl;
+        return;
+    }
+
+    cout << "Enter total pages: ";
+    if (!(cin >> newBook.totalPages))
+    {
+        cin.clear();
+        cin.ignore(10000, '\n');
+        cout << "Invalid page count." << endl;
+        return;
+    }
+    cin.ignore(10000, '\n');
+
+    if (newBook.totalPages <= 0)
+    {
+        cout << "Total pages must be greater than zero." << endl;
+        return;
+    }
+
+    newBook.pagesRead = 0;
+    newBook.learnedCount = 0;
+
+    books[bookCount] = newBook;
+    bookCount++;
+
+    saveBooks(books, bookCount);
+    cout << "Book added successfully. Book ID: "
+         << newBook.id << endl;
+}

@@ -248,15 +248,15 @@ void addBook(Book books[], int &bookCount) // Add a new book to the list of book
     cout << "Book added successfully. Book ID: "
          << newBook.id << endl;
 }
-void displayBooks(const Book books[], int bookCount)
+void displayBooks(const Book books[], int bookCount) // Display the list of books along with their details
 {
-    if (bookCount == 0)
+    if (bookCount == 0) // Check if there are no books to display
     {
         cout << "No books have been added yet." << endl;
         return;
     }
 
-    for (int i = 0; i < bookCount; i++)
+    for (int i = 0; i < bookCount; i++) // Loop through each book and display its details, including ID, title, total pages, pages read, remaining pages, completion percentage, and learned words count
     {
         cout << "\nBook ID: " << books[i].id << endl;
         cout << "Title: " << books[i].title << endl;
@@ -271,15 +271,15 @@ void displayBooks(const Book books[], int bookCount)
     }
 }
 
-int searchBook(
+int searchBook( // Search for a book by title and return its index in the array, or -1 if not found
     const Book books[],
     int bookCount,
     const string &title
 )
 {
-    string target = toLowerCase(title);
+    string target = toLowerCase(title); // Convert the search title to lowercase for case-insensitive comparison
 
-    for (int i = 0; i < bookCount; i++)
+    for (int i = 0; i < bookCount; i++) // Loop through each book and compare its title (in lowercase) with the search title
     {
         if (toLowerCase(books[i].title) == target)
         {
@@ -290,7 +290,7 @@ int searchBook(
     return -1;
 }
 
-void updateProgress(Book books[], int index, int bookCount)
+void updateProgress(Book books[], int index, int bookCount) // Update the reading progress for a specific book by allowing the user to input the new number of pages read
 {
     if (index < 0)
     {
@@ -298,21 +298,21 @@ void updateProgress(Book books[], int index, int bookCount)
         return;
     }
 
-    int newPagesRead;
+    int newPagesRead; // Prompt the user to enter the updated number of pages read for the selected book and validate the input to ensure it is within the valid range (0 to total pages)
 
     cout << "Book: " << books[index].title << endl;
     cout << "Current pages read: "
          << books[index].pagesRead << endl;
     cout << "Enter updated pages read: ";
 
-    if (!(cin >> newPagesRead))
+    if (!(cin >> newPagesRead)) // Validate the input to ensure it is a valid integer
     {
         cin.clear();
         cin.ignore(10000, '\n');
         cout << "Invalid input." << endl;
         return;
     }
-    cin.ignore(10000, '\n');
+    cin.ignore(10000, '\n'); // Clear the input buffer to remove any remaining characters after reading the integer
 
     if (newPagesRead < 0 ||
         newPagesRead > books[index].totalPages)
@@ -327,14 +327,14 @@ void updateProgress(Book books[], int index, int bookCount)
     cout << "Reading progress updated." << endl;
 }
 
-bool addWordToBook(
+bool addWordToBook( // Add a learned word and its meaning to a specific book's vocabulary list, ensuring that the word is not already present and that the maximum limit of learned words has not been exceeded
     Book books[],
     int bookIndex,
     const string &word,
     const string &meaning
 )
 {
-    if (bookIndex < 0 || bookIndex >= MAX_BOOKS)
+    if (bookIndex < 0 || bookIndex >= MAX_BOOKS) // Validate the book index to ensure it is within the valid range
     {
         cout << "Invalid book index." << endl;
         return false;
@@ -342,7 +342,7 @@ bool addWordToBook(
 
     Book &selectedBook = books[bookIndex];
 
-    for (int i = 0; i < selectedBook.learnedCount; i++)
+    for (int i = 0; i < selectedBook.learnedCount; i++) // Check if the word is already present in the book's learned words list (case-insensitive comparison)
     {
         if (toLowerCase(selectedBook.learnedWords[i][0]) ==
             toLowerCase(word))
@@ -352,7 +352,7 @@ bool addWordToBook(
         }
     }
 
-    if (selectedBook.learnedCount >= MAX_WORDS_PER_BOOK)
+    if (selectedBook.learnedCount >= MAX_WORDS_PER_BOOK) // Check if the maximum limit of learned words for the book has been reached
     {
         cout << "This book has reached its 50-word vocabulary limit."
              << endl;
@@ -368,7 +368,7 @@ bool addWordToBook(
     return true;
 }
 
-void displayBookVocabulary(const Book &book)
+void displayBookVocabulary(const Book &book) // Display the learned words and their meanings for a specific book, or indicate if no vocabulary has been saved for the book
 {
     cout << "\nVocabulary for: " << book.title << endl;
 
@@ -378,7 +378,7 @@ void displayBookVocabulary(const Book &book)
         return;
     }
 
-    for (int i = 0; i < book.learnedCount; i++)
+    for (int i = 0; i < book.learnedCount; i++) // Loop through each learned word and display its word and meaning
     {
         cout << i + 1 << ". "
              << book.learnedWords[i][0] << " - "

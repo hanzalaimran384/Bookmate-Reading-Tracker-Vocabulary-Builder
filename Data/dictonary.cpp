@@ -5,7 +5,7 @@
 // 1. LOAD DICTIONARY
 // =====================================
 
-//loading the dictonary
+//loading the dictonary from files to arrays
 bool loadDictionary(Word dictionary[], int &wordCount)
 {
     ifstream file(DICTIONARY_FILE);
@@ -116,7 +116,7 @@ int searchWord(
 
     return -1;  // if word does exist in dictionary then it returns -1
 }
-
+ 
 
 // =====================================
 // 4. DISPLAY ONE WORD

@@ -39,7 +39,7 @@ struct Book
 
 inline string toLowerCase(string value)
 {
-    for (int i = 0; i < static_cast<int>(value.length()); i++)
+    for (int i = 0; i < static_cast<int>(value.length()); i++)  
     {
         value[i] = static_cast<char>(
             tolower(static_cast<unsigned char>(value[i]))

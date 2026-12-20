@@ -1,0 +1,5 @@
+# Compiled executable
+*.exe
+
+# Generated book vocabulary files
+Data/book_*.txt

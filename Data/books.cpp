@@ -451,24 +451,38 @@ bool addWordToBook(
     return true;
 }
 
+// Recursive function to display learned vocabulary
+void displayVocabularyRecursive(const Book &book, int index)
+{
+    // Base case: Stop when all words are displayed
+    if (index >= book.learnedCount)
+    {
+        return;
+    }
 
-// Display the learned words and their meanings for a specific book
+    cout << index + 1 << ". "
+         << book.learnedWords[index][0] << " - "
+         << book.learnedWords[index][1] << endl;
+
+    // Recursive call to display the next word
+    displayVocabularyRecursive(book, index + 1);
+}
+
+
+// Display vocabulary using pointer and recursion
 void displayBookVocabulary(const Book &book)
 {
-    cout << "\nVocabulary for: " << book.title << endl;
+    // Pointer stores the address of the selected book
+    const Book *bookPtr = &book;
 
-    if (book.learnedCount == 0)
+    cout << "\nVocabulary for: " << bookPtr->title << endl;
+
+    if (bookPtr->learnedCount == 0)
     {
         cout << "No vocabulary has been saved for this book."
              << endl;
         return;
     }
 
-    // Display every learned word and its meaning
-    for (int i = 0; i < book.learnedCount; i++)
-    {
-        cout << i + 1 << ". "
-             << book.learnedWords[i][0] << " - "
-             << book.learnedWords[i][1] << endl;
-    }
+    displayVocabularyRecursive(*bookPtr, 0);
 }

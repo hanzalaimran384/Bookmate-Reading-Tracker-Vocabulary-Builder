@@ -300,4 +300,3 @@ particularly|more than usual or especially|adverb|She explained the idea particu
 possibly|perhaps; maybe|adverb|She explained the idea possibly.|They completed the work possibly.|1
 quickly|at a fast speed|adverb|She explained the idea quickly.|They completed the work quickly.|1
 rarely|not often|adverb|She explained the idea rarely.|They completed the work rarely.|1
-
